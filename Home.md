@@ -1,14 +1,15 @@
 # speech2s の使い方
-scratch 2.0 (オフライン版) で音声認識ができます(Julius という音声認識ソフトを使っています)．
+scratch 2.0 (オフライン版) で音声認識ができます(Julius という音声認識エンジンを使っています)．
+
 ひとまず Windows (64bit) 版です．
 
-![speech2s](https://github.com/memakura/speech2s/blob/master/images/ScratchSpeechSynth.png)
+![speech2s](https://github.com/memakura/speech2s/blob/master/images/ScratchSpeechRecog.png)
 ![block_and_sample](https://github.com/memakura/speech2s/blob/master/images/block_and_sample_JA.png)
 
 
 ## インストール方法
-1. https://github.com/memakura/speech2s/blob/master/dist/speech2s-0.2-amd64.msi にて [Download] を選びます．
-    - msiファイルおよびインストールされるファイル一式はいずれもサイズが大きいので注意してください（100MB以上は必要です！）
+1. https://github.com/memakura/speech2s/releases にて，Downloads にある speech2s-(バージョン番号)-amd64.msi をダウンロードします．
+    - msiファイルおよびインストールされるファイル一式はいずれもサイズが大きいので注意してください（約250MB以上は必要です！）
 1. ダウンロードされた msi ファイルを実行します．
     1. Windows8以上では「WindowsによってPCが保護されました」と出る場合があるので，[詳細情報] をクリックして [実行] してください．
     1. Windows7では「発行元が不明」と出るかもしれませんが，これも同じく[実行] を選んでください．
