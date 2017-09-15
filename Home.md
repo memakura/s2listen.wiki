@@ -1,7 +1,7 @@
 # speech2s の使い方
-scratch 2.0 (オフライン版) で音声認識ができます (Julius という音声認識エンジンを使っています)．
-
-ひとまず Windows (64bit) 版です．
+- scratch 2.0 (オフライン版) で音声認識ができます．
+- Julius という音声認識エンジンを使っています．
+- ひとまず Windows (64bit) 版です．
 
 ![speech2s](https://github.com/memakura/speech2s/blob/master/images/ScratchSpeechRecog.png)
 ![block_and_sample](https://github.com/memakura/speech2s/blob/master/images/block_and_sample_JA.png)
@@ -61,7 +61,7 @@ scratch 2.0 (オフライン版) で音声認識ができます (Julius とい�
 ## 使用ポート
 speech2s は，Scratchとの通信で 50211 番ポート，Juliusとの通信で 10500 番ポートを使用します．
 
-[音声合成 s2speech](https://github.com/memakura/s2speech) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
+[音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
 
 ![音声合成との組み合わせ](https://github.com/memakura/speech2s/wiki/echoexample.png)
 
