@@ -61,7 +61,9 @@ scratch 2.0 (オフライン版) で音声認識ができます (Julius とい�
 ## 使用ポート
 speech2s は，Scratchとの通信で 50211 番ポート，Juliusとの通信で 10500 番ポートを使用します．
 
-[音声合成 s2speech](https://github.com/memakura/s2speech) の使用ポートは 50210 なので同時利用が可能です．組み合わせると音声対話システムを作成できます．
+[音声合成 s2speech](https://github.com/memakura/s2speech) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
+
+![音声合成との組み合わせ](https://github.com/memakura/speech2s/wiki/echoexample.png)
 
 ## 拡張機能
 1. JuliusはDNN (Deep Neural Network)版も動作しますが，サイズが大きいためひとまずインストーラからは外しています．
