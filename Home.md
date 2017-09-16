@@ -16,16 +16,16 @@
     1. このほかウイルスチェックソフトでも発行元が不明に関して何かしら警告が出る可能性があります．
 1. インストール先は変えることができますが，特に指定しなければ `C:\Program Files\speech2s` にインストールされます．(以下ではここにインストールしたことを前提に説明します．)
 
-## speech2sの起動方法
+## speech2s の起動方法
 - デスクトップ上の speech2s を実行するとコマンドプロンプト（黒い画面）がまずひとつ出てきます．その後，すぐにもう一つコマンドプロンプトが出てきます．
     1. 後から出てきたほうには `/// Module mode ready` などが表示されます．最初に出てきたほうには `=== Initialized JuliusClient ===` や `INPUT` などが表示されれば起動完了です．
-    1. 正しく起動されていれば，Scratch の「その他」ブロックの speech2sにて赤丸から緑丸になります．
+    1. 正しく起動されていれば，Scratch の「その他」ブロックの speech2s にて赤丸から緑丸になります．
 
 ## speech2s の終了方法
 - あとから開いたウィンドウ (ウィンドウの上部バーに speech2s と書かれてない方）で `Ctrl+C` を押すか，[X]マークで閉じてください．
 - 先に開いたウィンドウを先に閉じてしまった場合は，残りのウィンドウも忘れずに閉じてください．
 
-## デモおよびScratchでのプロジェクトの作り方
+## デモおよび Scratch でのプロジェクトの作り方
 - 以下のデモが参考になります．
     - `C:\Program Files\speech2s\00scratch\speech2s_demo.sb2`
     - 旗を押すと，「何か話してね」と表示後の5秒以内にしゃべった内容が Scratch cat の吹き出しに表示されます．
@@ -59,20 +59,20 @@
 </dl>
 
 ## 使用ポート
-speech2s は，Scratchとの通信で 50211 番ポート，Juliusとの通信で 10500 番ポートを使用します．
+speech2s は，Scratchとの通信で 50211 番ポート，Julius との通信で 10500 番ポートを使用します．
 
 [音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
 
 ![音声合成との組み合わせ](https://github.com/memakura/speech2s/wiki/echoexample.png)
 
 ## 拡張機能
-1. JuliusはDNN (Deep Neural Network)版も動作しますが，サイズが大きいためひとまずインストーラからは外しています．
-    - インストーラ版ではなくPythonから呼ぶ場合は，第一引数にDNNを指定するとDNN版になります．Pythonを使う場合は，[リポジトリの README.md](https://github.com/memakura/speech2s) を確認してください．
+1. Julius は DNN (Deep Neural Network)版も動作しますが，サイズが大きいためひとまずインストーラからは外しています．
+    - インストーラ版ではなくPythonから呼ぶ場合は，第一引数に DNN を指定すると DNN 版になります．Python を使う場合は，[リポジトリの README.md](https://github.com/memakura/speech2s) を確認してください．
 1. 音響モデルや言語モデルの差し替え
     - 現在はJuliusディクテーションキットに含まれているモデルを利用しています．
     - しかし，必要な単語が決まっている場合は言語モデル（どんな単語がどんな順で現れやすいかの辞書）を，しゃべる人や使うマイク，状況などが決まっている場合は音響モデル（各音がどんな信号と対応するか）を差し替える方がずっと認識精度がよくなるはずです．
-    - `C:\Program Files\speech2s\julius\model` の中にあるファイルを変更すればよいですが，これについては Juliusのマニュアルを見てください．
+    - `C:\Program Files\speech2s\julius\model` の中にあるファイルを変更すればよいですが，これについては Julius のマニュアルを見てください．
 
 ## ライセンス
 - 修正BSD
-- ただし，julius フォルダ内（Julius関連ファイル）については ThirdPartyLicenses.txt に従います．
+- ただし，julius フォルダ内（Julius 関連ファイル）については ThirdPartyLicenses.txt に従います．
