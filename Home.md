@@ -61,7 +61,7 @@
 ## 使用ポート
 speech2s は，Scratchとの通信で 50211 番ポート，Julius との通信で 10500 番ポートを使用します．
 
-[音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．
+[音声合成 s2speech](https://github.com/memakura/s2speech/wiki) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．また，[Arduino を制御できる s2aio](https://github.com/memakura/s2aio/wiki) は 50209 を使用するため，LED や モータ制御，センサなどと組み合わせても面白そうです．
 
 ![音声合成との組み合わせ](https://github.com/memakura/speech2s/wiki/echoexample.png)
 
