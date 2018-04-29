@@ -69,7 +69,7 @@ s2listen は，Scratchとの通信で 50211 番ポート，Julius との通信�
 
 [音声合成 s2speak](https://github.com/memakura/s2speak/wiki) の使用ポートは 50210 なので，下の図のように同時利用が可能です．組み合わせると音声対話システムを作成できます．また，[Arduino を制御できる s2aio](https://github.com/memakura/s2aio/wiki) は 50209 を使用するため，LED や モータ制御，センサなどと組み合わせても面白そうです．
 
-![音声合成との組み合わせ](https://github.com/memakura/s2listen/wiki/echoexample.png)
+<img width="600" alt="音声合成との組み合わせ" src="https://github.com/memakura/s2listen/wiki/echoexample.png">
 
 ## 拡張機能
 1. Julius は DNN (Deep Neural Network)版も動作しますが，サイズが大きいためひとまずインストーラからは外しています．
