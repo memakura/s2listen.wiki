@@ -7,7 +7,7 @@
 - 長々と書いてありますが，結局はまず Audacity を入れて，録音・再生しながら Windows 録音デバイスの設定を確認するのが近道だと思います．
 
 ## まず外部マイクなしで試してみる
-### (1) speech2s を実行します
+### (1) s2listen を実行します
 - Scratch は立ち上げなくていいです．
 - Julius が立ち上がった方の画面（あとから開くコマンドプロンプト）に表示されるメッセージを確認します．
 - 以下は画面の例です．接続されている音声入力デバイスによって表示が違います．
@@ -30,7 +30,7 @@ Stat: adin_portaudio: latency was set to 0.000000 msec
 - 最近の Windows はおそらくこの DirectSound が選ばれていると思うので，以下ではそれを前提に説明します．
 
 ### (2) Windows の既定デバイスを確認します
-1. Windowsの画面右下の ![スピーカーマーク](https://github.com/memakura/speech2s/wiki/audiodevicon.png) にあるスピーカーマークを右クリックします．
+1. Windowsの画面右下の ![スピーカーマーク](https://github.com/memakura/s2listen/wiki/audiodevicon.png) にあるスピーカーマークを右クリックします．
 1. [録音デバイス] を選びます．
 1. 「既定のデバイス」と表示されているデバイスがあると思います．
     -  Bluetooth 接続のマイクは「既定の通信デバイス」も表示されているかもしれません．マイクから音を入れ，右側のメーターが上がるかどうかを見て，どのマイクが使われているかを確認します．
@@ -47,12 +47,12 @@ Stat: adin_portaudio: latency was set to 0.000000 msec
 1. Windows のコマンドプロンプトを立ち上げます．
     - Windows10 だと左下の「ここに入力して検索」で `cmd` と入力すれば選べます．
     - もしくは 左下の Windows アイコンで右クリックし「ファイル名を指定して実行」を選んで `cmd` と入れても OK です．
-1. `"c:\Program Files\speech2s\julius\adintool.exe"` を実行してみます．
+1. `"c:\Program Files\s2listen\julius\adintool.exe"` を実行してみます．
     - バックスラッシュ \ は日本語 Windows では円マークです．
     - `c:\Pro` あたりまで打ち込んで `タブ` を押すと `"c:\Program Files"` あたりまで自動補完してくれます．出ない場合は何度か `タブ` を押してください．出たら `"c:\Program Files"\spe` あたりまで打ち込んでまた `タブ` を押す，などを繰り返します．二重引用符`"`は勝手に動いてくれます．
     - `adinrec` というツールもあるので間違えないように注意してください．（`adinrec` でも同じ確認ができますがオプションが異なります．）
     - 実行してコマンドのヘルプが表示されれば OK です．
-1. `"c:\Program Files\speech2s\julius\adintool.exe" -in mic -out file -filename mictest` を実行します．
+1. `"c:\Program Files\s2listen\julius\adintool.exe" -in mic -out file -filename mictest` を実行します．
     - コマンド名を打ち込むのが面倒な場合はカーソルの上を押すと，先ほど入力したコマンドが出てくるので，それに続けて`-in` 以下を打ち込みます．
     - Julius の立ち上げ時と同じようなメッセージが出て，最後に `<<< please speak >>>` が出れば OK です．
 1. マイクに向かって何かしゃべってみます．
@@ -72,9 +72,9 @@ Stat: adin_portaudio: latency was set to 0.000000 msec
 
 ### (4) Audacity でより詳細に確認してみます
 1. "Audacity" でインターネット検索すると見つかるのでインストールしておきます．
-![Audacity](https://github.com/memakura/speech2s/wiki/audacity_le.png)
+![Audacity](https://github.com/memakura/s2listen/wiki/audacity_le.png)
 1. [録音と再生] > [オーバーダブ]をオフにしておきます．
-1. 図の(a)で**speech2s を立ち上げたときに選ばれているデバイス**を指定します．
+1. 図の(a)で**s2listen を立ち上げたときに選ばれているデバイス**を指定します．
     - 上の例では「Windows DirectSound」「プライマリ サウンドキャプチャ ドライバー」を選ぶことになります．
     - 「1(モノ)録音チャネル」を選んでください．一番右のスピーカーマーク（再生デバイス）は音の確認をするためですが，通常は「プライマリ サウンド ドライバー」で OK です．
 1. 図の(b)で「16000」を選びます．
@@ -92,7 +92,7 @@ Stat: adin_portaudio: latency was set to 0.000000 msec
 - あらかじめペアリングされた Bluetooth マイクであれば接続します．
 - 有線マイクを USB やマイク端子に接続してもよいです．
 
-### (2) speech2s を実行してみます
+### (2) s2listen を実行してみます
 - たとえば以下は Bluetooth ヘッドセットをつないだ場合ですが，デバイス 11番 が追加されています．マイクの種類やPCの設定によって異なり，マイク端子への接続の場合，デバイス自体は追加されないかもしれません．
 ```
     1 [MME: Microsoft サウンド マッパー - Input]
@@ -114,11 +114,11 @@ Stat: adin_portaudio: [Windows DirectSound: プライマリ サウンド キャ�
 1. 追加マイクの調整をします．
     - Audacity の図(a)の「プライマリ サウンドキャプチャ ドライバー」の部分で，用いたいマイクを選び，録音と再生を繰り返しながら，Windows 録音デバイスの設定で音量レベルや拡張機能などを調整します．
     - Audacity を用いない場合は，adintool を実行する前に `set PORTAUDIO_DEV_NUM=11` （追加マイクが11番の場合）を実行しておけば，adintool で録音するデバイスを切り替えられます．もとに戻すには `set PORTAUDIO_DEV_NUM=` を実行します．（`=`まで必要）
-1. デスクトップにある speech2s のアイコンを右クリックして[プロパティ]を選びます．
-![Shortcutプロパティ](https://github.com/memakura/speech2s/wiki/shortcut.png)
-1. 「リンク先」の最後に ` -d (デバイス番号)` を加えます．speech2s もしくは adintool を実行したときに出てくる，自分が使いたいマイクの数字を指定してください．上の例では，図のように `-d 11` を指定することになります．
+1. デスクトップにある s2listen のアイコンを右クリックして[プロパティ]を選びます．
+![Shortcutプロパティ](https://github.com/memakura/s2listen/wiki/shortcut.png)
+1. 「リンク先」の最後に ` -d (デバイス番号)` を加えます．s2listen もしくは adintool を実行したときに出てくる，自分が使いたいマイクの数字を指定してください．上の例では，図のように `-d 11` を指定することになります．
 1. 「これらの設定を変更するには管理者の権限が必要です」と表示された場合は「続行」を選びます．
-1. 以上で，speech2s を実行すると指定したデバイスが選択されるようになります．（最後の２行）
+1. 以上で，s2listen を実行すると指定したデバイスが選択されるようになります．（最後の２行）
 ```
 Stat: adin_portaudio: sound capture devices:
     1 [MME: Microsoft サウンド マッパー - Input]
