@@ -4,7 +4,7 @@
 - ひとまず Windows (64bit) 版です．
 
 ![s2listen](https://github.com/memakura/s2listen/blob/master/images/ScratchSpeechRecog.png)
-<img width="500" alt="block_and_sample" src="https://github.com/memakura/s2listen/blob/master/images/block_and_sample_JA.png">
+<img width="400" alt="block_and_sample" src="https://github.com/memakura/s2listen/blob/master/images/block_and_sample_JA.png">
 
 
 ## インストール方法
