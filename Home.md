@@ -32,6 +32,7 @@
 ## デモおよび Scratch でのプロジェクトの作り方
 - 以下のデモが参考になります．
     - `C:\Program Files\s2listen\00scratch\s2listen_demo.sb2`
+        - [s2listen_demo.sb2](https://github.com/memakura/s2listen/raw/master/00scratch/s2listen_demo.sb2)からもダウンロードできます．    
     - 旗を押すと，「何か話してね」と表示後の5秒以内にしゃべった内容が Scratch cat の吹き出しに表示されます．
     - `s` を押すと，１ターンだけのしりとりができます．「ご」から始まることばか，そうでないかを判断します．漢字として認識されることもあり，その場合はうまくいきません・・
     - `a` を押すと，しゃべった文に品詞を分解（解析）して教えてくれます．
@@ -39,6 +40,7 @@
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. `C:\Program Files\s2listen\00scratch\s2listen_JA.s2e` を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
+        - [s2listen_JA.s2e](https://github.com/memakura/s2listen/raw/master/00scratch/s2listen_JA.s2e)からもダウンロードできます．（右クリックの「名前を付けてリンク先を保存」などで保存できます．）
 
 ## ブロックの説明
 <dl>
