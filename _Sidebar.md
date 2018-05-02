@@ -1,3 +1,4 @@
+- [HOME](https://github.com/memakura/s2listen/wiki/)
 - [マイクの設定](https://github.com/memakura/s2listen/wiki/SetInputDevice)
 - [他の拡張ブロック](https://memakura.github.io/dialogsystem/)
 - [対話システム全体の設計方針](https://memakura.github.io/dialogsystem/design)

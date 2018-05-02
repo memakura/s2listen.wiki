@@ -1,4 +1,4 @@
-[(s2speakの使い方)](https://github.com/memakura/s2speak/wiki/) [(他の拡張ブロック)](https://memakura.github.io/dialogsystem/)
+[(HOME)](https://github.com/memakura/s2listen/wiki/) [(他の拡張ブロック)](https://memakura.github.io/dialogsystem/)
 
 # 音声入力デバイス（マイク）の設定
 

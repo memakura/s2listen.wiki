@@ -1,4 +1,4 @@
-[(他の拡張ブロック)](https://memakura.github.io/dialogsystem/)
+[(マイクの設定)](https://github.com/memakura/s2listen/wiki/SetInputDevice) [(他の拡張ブロック)](https://memakura.github.io/dialogsystem/)
 
 # s2listen の使い方
 - scratch 2.0 (オフライン版) で音声認識ができます。
